@@ -1,0 +1,25 @@
+name: tcs_learning_app
+description: Simple Flutter app demo (CRUD) connected to Firebase Firestore.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+  # versiones compatibles con Flutter 3.38.2
+  firebase_core: ^2.32.0
+  cloud_firestore: ^4.15.10
+  firebase_auth: ^4.17.8
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "330427259116",
+    "firebase_url": "https://tcs-learning-app-default-rtdb.firebaseio.com",
+    "project_id": "tcs-learning-app",
+    "storage_bucket": "tcs-learning-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330427259116:android:c8bf602b1c0d6a94712dc9",
+        "android_client_info": {
+          "package_name": "com.example.tcs_learning_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkGfR4eDsD_G_6txPv0mMH0nusz8Qv5Mg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330427259116:android:5e070f54c5965d8a712dc9",
+        "android_client_info": {
+          "package_name": "com.tcs.learningapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkGfR4eDsD_G_6txPv0mMH0nusz8Qv5Mg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
